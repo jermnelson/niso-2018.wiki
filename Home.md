@@ -35,4 +35,4 @@ Starting from **Queens Library API Requirements Document For e-Content Partners*
 </tr>
 </table>
 
-Recently, the working group is exploring collaboration with the BIC committee in the United Kingdom on overlapping work between the two groups. Finally, the working group just created four subcommittees to finish the deliverable for the FASTEN Working Group, an Introduction group, a Recommended Practices group, a Recommended Standards group, and finally an API specification group. 
+Recently, the working group is exploring collaboration with the [BIC](http://www.bic.org.uk/) committee on overlapping work between the two groups. Finally, the working group just created four subcommittees to finish the deliverable for the FASTEN Working Group, an Introduction group, a Recommended Practices group, a Recommended Standards group, and finally an API specification group. 
