@@ -34,4 +34,5 @@ Starting from **Queens Library API Requirements Document For e-Content Partners*
 <td>Library Business</td><td>Patron access of eContent from logged-in library page</td><td>API Specification</td><td>The ILS (or discovery layer) should be able to construct a URL which will deliver a logged-in patron directly to a logged-in session on the eContent vendor's site, either to the eContent "home", or to a specific title.</td>
 </tr>
 </table>
+
 Recently, the working group is exploring collaboration with the BIC committee in the United Kingdom on overlapping work between the two groups. Finally, the working group just created four subcommittees to finish the deliverable for the FASTEN Working Group, an Introduction group, a Recommended Practices group, a Recommended Standards group, and finally an API specification group. 
